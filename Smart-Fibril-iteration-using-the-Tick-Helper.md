@@ -15,6 +15,6 @@ By default there will be a tick inserted at the beginning of each iteration. The
 
 These two loops will automatically interleave their execution. You can interleave more complex types of iteration such as mapping and filtering. See the [Guards](https://github.com/wouterken/Fibril/wiki/Guards) section for more information about this.
 
-Previous: [Yielding From a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-from-a-Fibril)
-
 Next: [Asynchronous code in a Fibril](https://github.com/wouterken/Fibril/wiki/Asynchronous-Code-in-a-Fibril)
+
+Previous: [Yielding From a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-from-a-Fibril)
