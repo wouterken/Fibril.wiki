@@ -26,4 +26,5 @@ To see the benefits of using Fibril you will likely want to start two or more Fi
 Read the next sections to discover various examples of how you might do this.
 
 Previous: [Home](https://github.com/wouterken/Fibril/wiki)
-Previous: [Yielding from a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-From-a-Fibril)
+
+Next: [Yielding from a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-From-a-Fibril)
