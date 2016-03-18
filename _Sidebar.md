@@ -5,3 +5,7 @@
 * [Asynchronous code in a Fibril](https://github.com/wouterken/Fibril/wiki/Asynchronous-Code-in-a-Fibril)
     * [Async Helper](https://github.com/wouterken/Fibril/wiki/Async-Helper)
     * [Futures](https://github.com/wouterken/Fibril/wiki/Futures)
+* [Guards](https://github.com/wouterken/Fibril/wiki/Guards)
+* [Guards](https://github.com/wouterken/Fibril/wiki/Looping Fibrils)
+* [Guards](https://github.com/wouterken/Fibril/wiki/Blocking IO Loops)
+* [Guards](https://github.com/wouterken/Fibril/wiki/Concurrent iteration inside a Fibril)
