@@ -38,3 +38,8 @@ end
 In this example the upper fibril will allow the event loop to continue processing other tasks while it waits for the async operations to complete. Once the IO has completed the top fibril will continue to execute in an identical way to the Fibril in the previous example.
 
 Fibril adds the `async` helper to the BasicObject, allowing any method at all to be executed asynchronously inside a Fibril. No need to write special async versions of methods yourself.
+
+
+Next: [Futures](https://github.com/wouterken/Fibril/wiki/Futures)
+
+Previous: [Asynchronous code in a Fibril](https://github.com/wouterken/Fibril/wiki/Asynchronous-Code-in-a-Fibril)
