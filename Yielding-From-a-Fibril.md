@@ -49,3 +49,7 @@ end
 ```
 
 In this example the long running tasks allows the event loop to tick at various logical stages throughout its execution. Upon a tick the event loop will resume the next task in the queue and the remainder of the current task will be added to the end of the queue. The same work is done, but the short task is given the opportunity to finish first.
+
+Previous: [Starting a Fibril](https://github.com/wouterken/Fibril/wiki/Starting-a-Fibril)
+
+Next: [Smart Fibril iteration using the Tick helper](https://github.com/wouterken/Fibril/wiki/Smart-Fibril-iteration-using-the-Tick-Helper)
