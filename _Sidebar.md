@@ -2,3 +2,6 @@
 * [Starting a Fibril](https://github.com/wouterken/Fibril/Staring-a-Fibril)
 * [Yielding from a Fibril](https://github.com/wouterken/Fibril/Yielding-from-a-Fibril)
     * [Smart Fibril iteration using the Tick Helper](Smart-Fibril-iteration-using-the-Tick-Helper)
+* [Asynchronous code in a Fibril](https://github.com/wouterken/Fibril/wiki/Asynchronous-Code-in-a-Fibril)
+    * [Async Helper](https://github.com/wouterken/Fibril/wiki/Async-Helper)
+    * [Futures](https://github.com/wouterken/Fibril/wiki/Futures)
