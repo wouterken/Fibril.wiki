@@ -24,3 +24,6 @@ The code above will print the statement after which the event loop will instantl
 To see the benefits of using Fibril you will likely want to start two or more Fibrils inside the event loop.
 
 Read the next sections to discover various examples of how you might do this.
+
+Previous: [Home](https://github.com/wouterken/Fibril/wiki)
+Previous: [Yielding from a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-From-a-Fibril)
