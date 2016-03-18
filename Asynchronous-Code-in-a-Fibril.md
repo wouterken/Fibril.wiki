@@ -6,7 +6,6 @@ In this case it makes a lot of sense to execute this blocking code in a separate
 
 The beauty of this is that asynchronous operations yield to allow other code to continue executing, but the executing fibril will resume once the asynchronous operation is completed. The advantage of using Fibrils for this is that all code except for the single blocking operation is still executed in a single thread, and the code you write looks linear. No need for callback functions or blocks.
 
+Next: [Async Helper](https://github.com/wouterken/Fibril/wiki/Async-Helper)
 
 Previous: [Smart Fibril iteration using the Tick Helper](https://github.com/wouterken/Fibril/wiki/Smart-Fibril-iteration-using-the-Tick-Helper)
-
-Next: [Async Helper](https://github.com/wouterken/Fibril/wiki/Async-Helper)
