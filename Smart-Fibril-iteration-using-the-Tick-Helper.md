@@ -1,4 +1,4 @@
-Manually inserting tick statements can often feel overly [] as often in a busy algorithm it makes sense to simply tick at the start or at the end of each step in some iteration. Fibril provides the tick helper to help these kinds of algorithms run concurrently.
+Manually inserting tick statements can be tedious as often in a busy algorithm it makes sense to simply tick at the start or at the end of each step in some iteration. Fibril provides the tick helper to help these kinds of algorithms run concurrently.
 
 ```ruby
 Fibril do
