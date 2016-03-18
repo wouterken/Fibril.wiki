@@ -18,3 +18,5 @@ You may be interested in Fibril if:
 In scenarios where many IO bound operations are the performance bottleneck of your application Fibril is likely to provide performance benefits. In other scenarios performance should be comparable to that using threads or executing all tasks synchronously.
 
 At its simplest Fibril will allow you to write source code that looks shallow and linear while allowing multiple flows of execution to complete concurrently.
+
+Next: [Starting a Fibril](https://github.com/wouterken/Fibril/wiki/Starting-a-Fibril)
