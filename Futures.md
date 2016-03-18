@@ -21,3 +21,8 @@ Fibril do # Start the event loop
 end
 
 ```
+
+Next: [Guards](https://github.com/wouterken/Fibril/wiki/Guards)
+
+
+Previous: [Async Helper](https://github.com/wouterken/Fibril/wiki/Async-Helper)
