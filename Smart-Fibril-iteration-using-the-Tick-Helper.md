@@ -13,7 +13,7 @@ end
 ```
 By default there will be a tick inserted at the beginning of each iteration. The tick helper takes the optional named boolean arguments `tick_before` and `tick_after` to allow you to specify when you would like the loop to tick.
 
-These two loops will automatically interleave their execution. You can interleave more complex types of iteration such as mapping and filtering. See the Guards section for more information about this.
+These two loops will automatically interleave their execution. You can interleave more complex types of iteration such as mapping and filtering. See the [Guards](https://github.com/wouterken/Fibril/wiki/Guards) section for more information about this.
 
 Previous: [Yielding From a Fibril](https://github.com/wouterken/Fibril/wiki/Yielding-from-a-Fibril)
 
