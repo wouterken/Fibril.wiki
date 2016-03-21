@@ -10,6 +10,6 @@ You can use Guards to:
 The execution order of synchronous Fibrils is deterministic, however there is asynchronism in the mix this guarantee is thrown out the window. Guards can serve as a simple means to ensure your code is in a known, expected state before continuing onwards after some asynchronous code has completed.
 
 
-Next: [Looping Fibrils](https://github.com/wouterken/Fibril/wiki/Creating-Guards)
+Next: [Creating Guards](https://github.com/wouterken/Fibril/wiki/Creating-Guards)
 
 Previous: [Futures](https://github.com/wouterken/Fibril/wiki/Futures)
