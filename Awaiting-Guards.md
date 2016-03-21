@@ -7,6 +7,6 @@ Form 1. will block the surrounding fibril until the guard dependencies have been
 
 Form 2. will not block the surrounding fibril but will execute the given block when all guard dependencies have been met
 
-Previous: [Creating Guards](https://github.com/wouterken/Fibril/wiki/Creating-Guards)
-
 Next: [Iteration & Enumerables](https://github.com/wouterken/Fibril/wiki/Iteration-and-Enumerables)
+
+Previous: [Creating Guards](https://github.com/wouterken/Fibril/wiki/Creating-Guards)
