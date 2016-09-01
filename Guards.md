@@ -7,7 +7,7 @@ You can use Guards to:
   * Read the return value of one or more other fibrils
   * Read the return value of enumerable methods using fibrils
 
-The execution order of synchronous Fibrils is deterministic, however there is asynchronism in the mix this guarantee is thrown out the window. Guards can serve as a simple means to ensure your code is in a known, expected state before continuing onwards after some asynchronous code has completed.
+The execution order of synchronous Fibrils is deterministic, however once there is asynchronism in the mix this guarantee is thrown out the window. Guards can serve as a simple means to ensure your code is in a known, expected state before continuing onwards after some asynchronous code has completed.
 
 
 Next: [Creating Guards](https://github.com/wouterken/Fibril/wiki/Creating-Guards)
